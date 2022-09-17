@@ -1,3 +1,5 @@
+Here is a TypeScript object that the mermaid file will be parsed to. It will be used to generate the SQL.
+
 ``` typescript
 interface Table {
     tableName: string;
