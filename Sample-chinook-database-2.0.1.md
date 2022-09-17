@@ -21,9 +21,9 @@ erDiagram
   }
 
   employees {
-    INTEGER EmployeeId PK "TEST 2" 
-    NVARCHAR LastName PK
-    NVARCHAR FirstName
+    INTEGER EmployeeId PK "'Employee Id' NULL" 
+    NVARCHAR LastName PK "alias'Last Name' NULL" 
+    NVARCHAR20 FirstName
     NVARCHAR Title
     INTEGER ReportsTo
     DATETIME BirthDate
